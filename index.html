@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>HAPPY MONTHSARY BEBII</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Audio Element -->
+    <audio id="music" loop>
+        <source src="music.mp3" type="audio/mp3">
+    </audio>
+
+    <button class="music-control" id="musicBtn" onclick="toggleMusic()">
+        <svg id="musicIcon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+        </svg>
+    </button>
+
+    <div class="scene">
+        <div class="envelope-wrapper" id="envelope">
+            <div class="flap"></div>
+            <div class="seal"></div>
+            
+            <div class="letter">
+                <button class="close-btn" onclick="closeEnvelope(event)">&times;</button>
+                <div class="letter-content">
+                    <p class="text-xl font-bold mb-4 text-center text-red-700">My Dearestttt Bebiii,</p>
+                    <p class="mb-4"></p>Happy 31st Monthsaryyy, My Babyyyyy Casandraaa Koooo🥺❤️✨<br>
+                    <br>
+                        To my one and only Bosss Babyyyy, my Prettyyy Princessss, my Dudayyy Jagiiii, Wifeyyyy, Darlingggg, and Lalovessss kooo,
+
+                        <br><br>
+                        Happyyy, happyyyy 31st Monthsaryyyy satin, Wifeyyyy koooo! Can you believe it? 31 months na tayong magkasama. Thats 940+ days of choosing you, 940+ days of falling for you, and 940+ days of waiting for the moment na magiging totoo na ang lahat.
+                        <br><br>
+                        Pero bago ang lahat, I want to say this from the bottom of my heart: I am soooo, soooo sorryyyy, loveee. 
+                        Alam ko nitong mga nakaraang linggo, hindi tayo nakapag usap nang maayos. Alam ko na naging sobrang busy ako sa midterm, sa school, at sa kung anu-ano pang dumarating na school priorities. <br>
+                        <br> 
+                        
+                        Alam ko rin na baka may mga gabi na naghihintay ka sakin o sa mga reply or chats ko, pero dahil sa pagod at tambak na gawain, nakakatulog tayo ng hindi nakakapagusap ng 
+                        maayos o kaya naman ay maikli lang ang nasasabi ko.
+
+                        <br><br>
+
+                        Sobrang bigat sa loob ko na naramdaman mo sigurong na set aside ka, pero gusto ko malaman mo na kahit kailan, 
+                        hindi ka nawala sa isip ko. Sa gitna ng stress ko sa exams, projects, and activities. palagi kong tinitingnan yung pictures mo para magkaroon ng gana. 
+                        Promise ko sayo babawiiii ako babyyy sayooo.
+                        <br><br>
+                        happy 31stttt monthsaryyyyy ulitttt satin, babyyy kooo
+                        moreee monthsss, moreeee yearssss, moreee dreamssss, moreeee memoriessss, moreee “usss.”
+                        As long as it’s you, I’ll always choose you today, tomorrow, and every day and sana soon makita na tayo dahil excited na ako magawa 
+                        yung mga pangarap natin togetherrrr. </p>
+                    <p class="mt-8 text-right text-xl">Forever Yours,</p>
+                    <p class="text-right font-bold text-red-800">Your Pogiiii Asawa</p>
+                </div>
+            </div>
+
+            <div class="envelope">
+                <div class="pocket pocket-left"></div>
+                <div class="pocket pocket-right"></div>
+                <div class="pocket-bottom"></div>
+            </div>
+        </div>
+
+        <div class="instruction">TAP THE ENVELOPE TO OPEN</div>
+    </div>
+
+    <script src="script.js"></script>
+</body> 
+</html>
